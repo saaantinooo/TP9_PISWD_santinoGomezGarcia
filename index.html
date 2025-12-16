@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📅 Calendario Interactivo | TP9</title>
+    <meta name="description"
+        content="Calendario dinámico interactivo con detección de años bisiestos, marcado de feriados y día actual">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">📅 Calendario Interactivo</h1>
+        <p class="subtitle">TP9 - Proyecto de Implementación de Sitios Web Dinámicos</p>
+
+        <div class="calendar">
+            <div class="calendar__info">
+                <button class="calendar__nav calendar__prev" id="prev-month" aria-label="Mes anterior">◀</button>
+                <div class="calendar__header">
+                    <div class="calendar__month" id="month">Junio</div>
+                    <div class="calendar__year" id="year">2025</div>
+                </div>
+                <button class="calendar__nav calendar__next" id="next-month" aria-label="Mes siguiente">▶</button>
+            </div>
+
+            <div class="calendar-week">
+                <div class="calendar__day calendar__item">Lun</div>
+                <div class="calendar__day calendar__item">Mar</div>
+                <div class="calendar__day calendar__item">Mié</div>
+                <div class="calendar__day calendar__item">Jue</div>
+                <div class="calendar__day calendar__item">Vie</div>
+                <div class="calendar__day calendar__item calendar__weekend">Sáb</div>
+                <div class="calendar__day calendar__item calendar__weekend">Dom</div>
+            </div>
+
+            <div class="calendar-days" id="calendar-days">
+                <!-- Los días se agregan dinámicamente con JavaScript -->
+            </div>
+        </div>
+
+        <div class="legend">
+            <div class="legend__item">
+                <span class="legend__color legend__color--today"></span>
+                <span>Día actual</span>
+            </div>
+            <div class="legend__item">
+                <span class="legend__color legend__color--holiday"></span>
+                <span>Feriado</span>
+            </div>
+            <div class="legend__item">
+                <span class="legend__color legend__color--weekend"></span>
+                <span>Fin de semana</span>
+            </div>
+        </div>
+
+        <div class="info-panel" id="info-panel">
+            <p id="leap-year-info"></p>
+            <p id="holiday-info"></p>
+        </div>
+
+        <footer class="footer">
+            <p>EEST N.º 1 "Eduardo Ader" - Vicente López</p>
+            <p>7° año 2° - 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
